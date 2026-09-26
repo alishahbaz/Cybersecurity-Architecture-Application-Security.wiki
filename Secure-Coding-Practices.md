@@ -1,9 +1,4 @@
 
----
-
-## 8. `Secure-Coding-Practices.md`
-
-```markdown
 # Secure Coding Practices
 
 Secure coding practices are the rules, patterns, and habits developers use to reduce the chance of introducing security vulnerabilities into applications.
